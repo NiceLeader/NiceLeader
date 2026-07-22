@@ -1,8 +1,8 @@
-<h1 align="left">Maciej Lewandowski</h1>
+﻿<h1 align="left">Maciej Lewandowski</h1>
 
 ###
 
-<h3 align="left">Senior Blockchain Engineer — Solana · EVM · Bitcoin · Hyperledger DLT</h3>
+<p align="left">🌐 <a href="https://maciejlewandowski.dev"><strong>maciejlewandowski.dev</strong></a></p>`r`n`r`n###`r`n`r`n<h3 align="left">Senior Blockchain Engineer - Solana · EVM · Bitcoin · Hyperledger DLT</h3>
 
 ###
 
@@ -18,11 +18,11 @@
 ###
 
 <p align="left">
-  🟢 <strong>Solana token infrastructure</strong> — Token-2022, Meteora CP-AMM, Jupiter Swap, Helius RPC, Squads Multisig V4, GCP KMS signing<br>
-  🟢 <strong>Web3 payment rails</strong> — Wagmi / Viem / RainbowKit, stablecoin flows (USDC/USDT), x402 protocol, fiat on/off-ramp, ERC-4337 account abstraction<br>
-  🟢 <strong>Enterprise DLT</strong> — Hyperledger Besu / GoQuorum (QBFT), Firefly middleware (TM, KM, CM), Kaleido platform, Terraform-managed multi-env infra<br>
-  🟢 <strong>Fintech backend</strong> — Java / Spring Boot microservices, Solace messaging, Liquibase, Helm, Azure DevOps CI/CD for APAC enterprise client<br>
-  🟢 <strong>AI tooling</strong> — multi-agent dev workflows, MCP servers, automation pipelines (TypeScript / Python)
+  🟢 <strong>Solana token infrastructure</strong> - Token-2022, Meteora CP-AMM, Jupiter Swap, Helius RPC, Squads Multisig V4, GCP KMS signing<br>
+  🟢 <strong>Web3 payment rails</strong> - Wagmi / Viem / RainbowKit, stablecoin flows (USDC/USDT), x402 protocol, fiat on/off-ramp, ERC-4337 account abstraction<br>
+  🟢 <strong>Enterprise DLT</strong> - Hyperledger Besu / GoQuorum (QBFT), Canton Network (Daml), Firefly middleware (TM, KM, CM), Kaleido platform, Terraform-managed multi-env infra<br>
+  🟢 <strong>Fintech backend</strong> - Java / Spring Boot microservices, Solace messaging, Liquibase, Helm, Azure DevOps CI/CD for APAC enterprise client<br>
+  🟢 <strong>AI tooling</strong> - multi-agent dev workflows, MCP servers, automation pipelines (TypeScript / Python)
 </p>
 
 ###
@@ -32,7 +32,7 @@
 ###
 
 <p align="left">
-  <strong>Blockchain:</strong> Solana · Rust · Anchor · Solidity · Hyperledger Besu/GoQuorum · Firefly · Kaleido · EVM<br>
+  <strong>Blockchain:</strong> Solana · Rust · Anchor · Solidity · Hyperledger Besu/GoQuorum · Canton / Daml · Firefly · Kaleido · EVM<br>
   <strong>Web3:</strong> Web3.js · Ethers · Wagmi · Viem · SIWE · ERC-4337 · WalletConnect · Hardhat · Foundry<br>
   <strong>Backend:</strong> TypeScript · NestJS · Node · Java · Spring Boot · Python · PHP / Laravel<br>
   <strong>Data:</strong> PostgreSQL · Kysely · RabbitMQ · Redis · IPFS · Liquibase<br>
