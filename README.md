@@ -2,13 +2,28 @@
 
 ###
 
-<p align="left">🌐 <a href="https://maciejlewandowski.dev"><strong>maciejlewandowski.dev</strong></a></p>`r`n`r`n###`r`n`r`n<h3 align="left">Senior Blockchain Engineer - Solana · EVM · Bitcoin · Hyperledger DLT</h3>
+<p align="left">🌐 <a href="https://maciejlewandowski.dev"><strong>maciejlewandowski.dev</strong></a></p>
+
+###
+
+<h3 align="left">Senior Blockchain Engineer - Solana · EVM · Bitcoin · Hyperledger DLT</h3>
 
 ###
 
 <p align="left">
   7+ years building production systems across blockchain, fintech and enterprise backends.<br>
   Backend-heavy stack: TypeScript / NestJS, Java / Spring, Rust on Solana. Based in Poland 🇵🇱
+</p>
+
+###
+
+<h2 align="left">🔓 Featured open source</h2>
+
+###
+
+<p align="left">
+  🛩 <a href="https://github.com/NiceLeader/agent-flight-recorder"><strong>agent-flight-recorder</strong></a> - a local-only flight recorder for coding agents: one JSONL line per tool call across Claude Code and Codex, zero tokens, metadata-only (file contents are never logged - and a test pins that promise). MIT.<br>
+  📚 <a href="https://github.com/NiceLeader/llm-wiki-ops"><strong>llm-wiki-ops</strong></a> - the operations engine for an agent-maintained Obsidian vault (Karpathy LLM-wiki pattern): live junctions, generated MOC hubs, dead-link lint, attention budget, secrecy tripwire, and agent prompts for semantic lint. Apache-2.0.
 </p>
 
 ###
