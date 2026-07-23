@@ -24,6 +24,7 @@
 <p align="left">
   🛩 <a href="https://github.com/NiceLeader/agent-flight-recorder"><strong>agent-flight-recorder</strong></a> - a local-only flight recorder for coding agents: one JSONL line per tool call across Claude Code and Codex, zero tokens, metadata-only (file contents are never logged - and a test pins that promise). MIT.<br>
   🛡 <a href="https://github.com/NiceLeader/agent-guardrails"><strong>agent-guardrails</strong></a> - guardrails for unattended coding agents: secrets deny, destructive-git ask, verify-before-done, token metering - fail-open, measured friction (~0.4 asks/day, zero false positives). Apache-2.0.<br>
+  🩺 <a href="https://github.com/NiceLeader/agent-hooks-doctor"><strong>agent-hooks-doctor</strong></a> - kills the flashing terminal windows that AI-agent hooks spawn on Windows, and keeps them dead through plugin auto-updates. MIT.<br>
   📚 <a href="https://github.com/NiceLeader/llm-wiki-ops"><strong>llm-wiki-ops</strong></a> - the operations engine for an agent-maintained Obsidian vault (Karpathy LLM-wiki pattern): live junctions, generated MOC hubs, dead-link lint, attention budget, secrecy tripwire, and agent prompts for semantic lint. Apache-2.0.
 </p>
 
