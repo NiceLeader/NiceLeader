@@ -1,138 +1,64 @@
-﻿<h1 align="left">Maciej Lewandowski</h1>
+# Maciej Lewandowski
 
-###
+I build the backend systems that hold and move digital assets: custody and wallet
+infrastructure, tokenization platforms and multi-chain integrations. Seven-plus years across
+blockchain, fintech and enterprise backends, for startups and regulated finance.
 
-<p align="left">🌐 <a href="https://maciejlewandowski.dev"><strong>maciejlewandowski.dev</strong></a></p>
+Field notes on custody engineering: **[maciejlewandowski.dev](https://maciejlewandowski.dev)**
 
-###
+## Open source
 
-<h3 align="left">Senior Blockchain Engineer - Solana · EVM · Bitcoin · Hyperledger DLT</h3>
+Tooling I built for my own work and cleaned up for release.
 
-###
+- **[agent-flight-recorder](https://github.com/NiceLeader/agent-flight-recorder)** - zero-token, local-only flight recorder for coding agents. One JSONL line per tool call, across Claude Code and Codex.
+- **[agent-guardrails](https://github.com/NiceLeader/agent-guardrails)** - guardrails for unattended coding agents: secrets denial, destructive-git confirmation gates, token metering.
+- **[llm-wiki-ops](https://github.com/NiceLeader/llm-wiki-ops)** - operations engine for an agent-maintained knowledge base: semantic lint, attention budgeting, provenance rules.
+- **[agent-hooks-doctor](https://github.com/NiceLeader/agent-hooks-doctor)** - kills the flashing terminal windows that agent hooks spawn on Windows.
 
-<p align="left">
-  7+ years building production systems across blockchain, fintech and enterprise backends.<br>
-  Backend-heavy stack: TypeScript / NestJS, Java / Spring, Rust on Solana. Based in Poland 🇵🇱
-</p>
+## Writing
 
-###
+- [Why Your Deposit Detection Misses Money](https://maciejlewandowski.dev/blog/deposit-detection/) - proxy contracts, fee-on-transfer tokens, reorgs, UTXO edge cases and Solana token accounts.
+- [Transaction State Machines for Multi-Chain Custody](https://maciejlewandowski.dev/blog/transaction-state-machines/) - broadcast is not done, confirmed is not final, and retries are where money gets lost.
+- [Money in Rust: Making Illegal States Unrepresentable](https://maciejlewandowski.dev/blog/rust-money-types/) - newtypes, phantom-typed currencies, checked arithmetic and typestate.
 
-<h2 align="left">🔓 Featured open source</h2>
+[All posts](https://maciejlewandowski.dev/blog/)
 
-###
+## What I work on
 
-<p align="left">
-  🛩 <a href="https://github.com/NiceLeader/agent-flight-recorder"><strong>agent-flight-recorder</strong></a> - a local-only flight recorder for coding agents: one JSONL line per tool call across Claude Code and Codex, zero tokens, metadata-only (file contents are never logged - and a test pins that promise). MIT.<br>
-  🛡 <a href="https://github.com/NiceLeader/agent-guardrails"><strong>agent-guardrails</strong></a> - guardrails for unattended coding agents: secrets deny, destructive-git ask, verify-before-done, token metering - fail-open, measured friction (~0.4 asks/day, zero false positives). Apache-2.0.<br>
-  🩺 <a href="https://github.com/NiceLeader/agent-hooks-doctor"><strong>agent-hooks-doctor</strong></a> - kills the flashing terminal windows that AI-agent hooks spawn on Windows, and keeps them dead through plugin auto-updates. MIT.<br>
-  📚 <a href="https://github.com/NiceLeader/llm-wiki-ops"><strong>llm-wiki-ops</strong></a> - the operations engine for an agent-maintained Obsidian vault (Karpathy LLM-wiki pattern): live junctions, generated MOC hubs, dead-link lint, attention budget, secrecy tripwire, and agent prompts for semantic lint. Apache-2.0.
-</p>
+**Custody and wallet infrastructure.** Key management and signing flows (cloud KMS), multisig
+and MPC wallets, deposit detection, transaction lifecycle and reorg handling across Bitcoin,
+EVM chains and Solana.
 
-###
+**Tokenization and enterprise DLT.** Permissioned networks for financial institutions:
+Hyperledger Besu (QBFT), Canton Network (Daml), Firefly middleware, Kaleido,
+with Terraform-managed multi-environment infrastructure.
 
-<h2 align="left">🔭 Currently</h2>
+**Payment rails.** Stablecoin flows (USDC/USDT), account abstraction (ERC-4337), fiat
+on- and off-ramp integrations, wallet connectivity.
 
-###
+**AI-assisted delivery.** Multi-agent development workflows with review gates, MCP servers
+and automation pipelines, with the judgement to verify AI-generated code on paths where
+correctness is not optional.
 
-<p align="left">
-  🟢 <strong>Solana token infrastructure</strong> - Token-2022, Meteora CP-AMM, Jupiter Swap, Helius RPC, Squads Multisig V4, GCP KMS signing<br>
-  🟢 <strong>Web3 payment rails</strong> - Wagmi / Viem / RainbowKit, stablecoin flows (USDC/USDT), x402 protocol, fiat on/off-ramp, ERC-4337 account abstraction<br>
-  🟢 <strong>Enterprise DLT</strong> - Hyperledger Besu / GoQuorum (QBFT), Canton Network (Daml), Firefly middleware (TM, KM, CM), Kaleido platform, Terraform-managed multi-env infra<br>
-  🟢 <strong>Fintech backend</strong> - Java / Spring Boot microservices, Solace messaging, Liquibase, Helm, Azure DevOps CI/CD for APAC enterprise client<br>
-  🟢 <strong>AI tooling</strong> - multi-agent dev workflows, MCP servers, automation pipelines (TypeScript / Python)
-</p>
+Public track record: I led development of the WORK token, shipped SDKs in
+several languages and moved settlement onto L2 rollups for a 17-million-user platform. It is
+listed and independently trackable: [CoinMarketCap](https://coinmarketcap.com/currencies/worken/) ·
+[CoinGecko](https://www.coingecko.com/en/coins/paidwork-worken)
 
-###
+## Stack
 
-<h2 align="left">🛠 Core Stack</h2>
+**Languages** Rust · Solidity · TypeScript · Java · Python
 
-###
+**Chains** Solana (Anchor, Token-2022) · EVM · Bitcoin · Hyperledger Besu · Canton / Daml
 
-<p align="left">
-  <strong>Blockchain:</strong> Solana · Rust · Anchor · Solidity · Hyperledger Besu/GoQuorum · Canton / Daml · Firefly · Kaleido · EVM<br>
-  <strong>Web3:</strong> Web3.js · Ethers · Wagmi · Viem · SIWE · ERC-4337 · WalletConnect · Hardhat · Foundry<br>
-  <strong>Backend:</strong> TypeScript · NestJS · Node · Java · Spring Boot · Python · PHP / Laravel<br>
-  <strong>Data:</strong> PostgreSQL · Kysely · RabbitMQ · Redis · IPFS · Liquibase<br>
-  <strong>Infra:</strong> AWS · GCP · Kubernetes · Terraform · Docker · ArgoCD · Helm · Azure DevOps
-</p>
+**Backend** NestJS · Spring Boot · PostgreSQL · Solace · RabbitMQ · Redis · Liquibase
 
-###
+**Infra** AWS · GCP · Kubernetes · Terraform · Docker · Helm · ArgoCD
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" height="40" alt="solidity"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/rust/000000" height="40" alt="rust"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nestjs/E0234E" height="40" alt="nestjs"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/laravel/FF2D20" height="40" alt="laravel"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" alt="terraform"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="40" alt="aws"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="gcp"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux"  />
-</div>
+## Contact
 
-###
+Open to new projects (B2B, remote).
 
-<h2 align="left">📊 GitHub Stats</h2>
-
-###
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NiceLeader&theme=tokyonight" alt="profile" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=NiceLeader&theme=tokyonight&hide_border=true" height="180" alt="streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NiceLeader&theme=tokyonight" height="180" alt="top langs" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NiceLeader&theme=tokyonight" height="180" alt="stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NiceLeader&theme=tokyonight&utcOffset=2" height="180" alt="productive time" />
-</div>
-
-###
-
-<h2 align="left">📫 Contact</h2>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/maciejlewandowsky/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin"  />
-  </a>
-  <a href="https://discord.com/users/niceleader_" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord"  />
-  </a>
-</div>
-
-###
+[maciejlewandowski.dev](https://maciejlewandowski.dev) ·
+[LinkedIn](https://www.linkedin.com/in/maciejlewandowsky/) ·
+contact@maciejlewandowski.dev
